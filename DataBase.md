@@ -1,6 +1,5 @@
-## Database
+## **Account Strucuture**  
 
-- **Account Strucuture**  
   
 | Data       | Variable         | Type   | Description |
 |------------|------------------|--------|-------------|
