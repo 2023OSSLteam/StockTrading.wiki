@@ -72,6 +72,18 @@ void calculateRSI(map<string, vector<int>>& stocks, string stockName)
 - map\<string, vector\<int\>\>& stocks : KOSPI 200 Data로, key값이 종목명 value값이 시계열 데이터
 - string stockName : RSI 산출할 종목 이름
 
+$$RSI = 100 - (100 / (1 + RS))$$
+
+$$RS = n 기간 동안의 평균 상승액 / n 기간 동안의 평균 하락액$$
+
+RS 계산 방법:
+1. 각 기간의 종가 간의 차이를 계산합니다.
+2. 상승액(양수 차이)과 하락액(음수 차이)을 분리합니다.
+3. n 기간 동안의 평균 상승액(AG)을 상승액들의 합을 n으로 나누어 계산합니다.
+4. n 기간 동안의 평균 하락액(AL)을 하락액들의 합을 n으로 나누어 계산합니다.
+5. RS를 AG를 AL로 나누어 계산합니다.
+
+
 <!-- ---------------------------------------- -->
 
 
