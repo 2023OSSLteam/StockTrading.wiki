@@ -16,7 +16,8 @@ int readall(vector<account> users)
 ```
 
 
-<img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/read(R).png" width="500" height="300">
+<img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/read(R).png" width="500" height="300">  
+
 ## ReadALL : 모든 회원의 개인 정보 출력
 관리자 권한을 가진 계좌의 정보(계좌번호, 비밀번호)를 입력하여 ReadALL 접근 시  
 모든 User의 매입자산, 평가자산, 수익률, 수익, 보유 기업, 매수 평단가, 현재 금액, 보유 수량 출력
