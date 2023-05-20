@@ -18,7 +18,7 @@ Stock Trading System은 국내 주식 거래를 위한 C++ 기반 시스템으�
 | ![User 2](https://avatars.githubusercontent.com/u/98140860?v=4)       | ![User 1](https://avatars.githubusercontent.com/u/130415523?v=4) |
 | 포항에서 **AI Quant Developer**를 꿈꾸다..!! | "" |
 
-### 김성은
+### Position of 김성은
 
 - KOSPI200 Data Scraping <br> 
 - DataBase 구축  <br> 
@@ -30,3 +30,7 @@ Stock Trading System은 국내 주식 거래를 위한 C++ 기반 시스템으�
 - calculateRSI구현  <br> 
 - printNowStock구현 <br> 
 - whoBest구현 <br>  
+
+### Position of 김성지
+- CRUD 구축  <br>
+- 
