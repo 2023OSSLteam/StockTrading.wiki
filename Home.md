@@ -50,4 +50,6 @@ Stock Trading System은 국내 주식 거래를 위한 C++ 기반 시스템으�
 
 ### Position of 김성지
 - CRUD 구축  <br>
-- 
+- 구매 및 판매 기능 구축<br>
+- 차트 기능 구축<br>
+- 우선 순위 기능 구축<br>
