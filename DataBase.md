@@ -28,7 +28,7 @@
 | 계좌 수익률 | assetReturnRatio | float  | 매입 금액과 평가 금액의 가격 비율 *e.g. 14%*|
 | 계좌 수익 | assetReturnValue | int    | 평가 금액 - 매입 금액 *e.g. 124,000*|
 
-- (Account Strucuture Sample)[https://github.com/2023OSSLteam/StockTrading/blob/main/ossproject/data/userdata/user.txt]
+- [Account Strucuture Sample](https://github.com/2023OSSLteam/StockTrading/blob/main/ossproject/data/userdata/user.txt)
 
 ## **Stock Time Series Data Strucuture**  
 
