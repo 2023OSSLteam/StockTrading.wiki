@@ -70,6 +70,7 @@ void calculateRSI(map<string, vector<int>>& stocks, string stockName)
 ```
 ### Parameters
 - map\<string, vector\<int\>\>& stocks : KOSPI 200 Data로, key값이 종목명 value값이 시계열 데이터
+- string stockName : RSI 산출할 종목 이름
 
 <!-- ---------------------------------------- -->
 
