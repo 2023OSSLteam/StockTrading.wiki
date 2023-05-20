@@ -4,10 +4,10 @@
 KOSPI200 데이터 내에 있는 주식이라면,  매수하고자 하는 종목의 입력과 주식 수를 입력 후,
 매수 진행 
 ```C++
-void buy(vector<account> &users, map<string, vector<int>> stockdata)
+void buy(vector\<account\> &users, map<string, vector\<int\>\> stockdata)
 ```
 ### Parameters
-- vector<account> &users : User 데이터들이 account structure vector 형태로 저장
+- vector\<account\> &users : User 데이터들이 account structure vector 형태로 저장
 
 <!-- ---------------------------------------- -->
 
