@@ -10,22 +10,10 @@ Stock Trading System은 국내 주식 거래를 위한 C++ 기반 시스템으�
 ## Schedule
 | Date       | Event                   |
 |------------|-------------------------|
-| 2023-05-06 | IDEA 및 Github repo 생성     |
-| ~ | ``        |
-| 2023-05-07 | 완료         |
-| 2023-05-09 | Client presentation     |
-| 2023-05-10 | Team building activity  |
-| 2023-05-11 | Dentist appointment     |
-| 2023-05-12 | Business trip           |
-| 2023-05-13 | Personal day            |
-| 2023-05-14 | Birthday celebration    |
-| 2023-05-15 | Project deadline        |
-| 2023-05-16 | Team lunch              |
-| 2023-05-17 | Networking event        |
-| 2023-05-18 | Gym session             |
-| 2023-05-19 | Movie night with friends |
-| 2023-05-20 | Volunteer work          |
-| 2023-05-21 | Day off                 |
+| Week 10 | **IDEA 구상** 및 **협업 Github repo 생성** |
+| Week 11 | **** **CRUD** |
+| Week 12 | **Extra Function** 구현 및 CRUD Bug Fix |
+| Week 13 | **최종 점검** 및 **Google Form 제출**|
 
 
 ## Co-Developer
