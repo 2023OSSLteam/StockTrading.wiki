@@ -7,9 +7,14 @@ Stock Trading System은 국내 주식 거래를 위한 C++ 기반 시스템으�
 - [DataBase PART](https://github.com/2023OSSLteam/StockTrading/wiki/DataBase)  
 - [Etxra Function PART](https://github.com/2023OSSLteam/StockTrading/wiki/extrafuntion)  
 
+## Schedule
+ 개발일정
+
+
 ## Co-Developer
 
 | 김성은 | 김성지 |
 |---------|------------|
 | ![User 2](https://avatars.githubusercontent.com/u/98140860?v=4)       | ![User 1](https://avatars.githubusercontent.com/u/130415523?v=4) |
 | 포항에서 **AI Quant Developer**를 꿈꾸다..!! | "" |
+| - KOSPI200 Data Scraping - DataBase 구축   | "" |
