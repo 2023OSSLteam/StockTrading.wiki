@@ -4,6 +4,10 @@
 ```C++
 void create (vector<account> &users,map<string, vector<int>> stockdata)
 ```
+
+<img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85(C).png" width="500" height="300"/>
+
+
 ## Read : 회원 검색 및 회원의 정보 출력
 User의 이름, 계좌번호, 비밀번호 입력 시 
 매입자산, 평가자산, 수익률, 수익, 보유 기업, 매수 평단가, 현재 금액, 보유 수량 출력
