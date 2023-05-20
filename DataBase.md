@@ -1,4 +1,5 @@
 ## **StockStrucuture**  
+  
 | Data       | Variable         | Type   | Description |  
 |종목명|name|string|해당 주식의 이름|  
 |매입가격|purchase_price|double|해당 주식 매수 당시의 주식 가격|  
