@@ -6,3 +6,10 @@ Stock Trading System은 국내 주식 거래를 위한 C++ 기반 시스템으�
 - [CRUD PART](https://github.com/2023OSSLteam/StockTrading/wiki/CRUD)  
 - [DataBase PART](https://github.com/2023OSSLteam/StockTrading/wiki/DataBase)  
 - [Etxra Function PART](https://github.com/2023OSSLteam/StockTrading/wiki/extrafuntion)  
+
+## Co-Developer
+
+| 김성은 | 김성지 |
+|---------|------------|
+| ![User 2](user2_photo.jpg)       | ![User 1](user1_photo.jpg) |
+| 2       | 3 |
