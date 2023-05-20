@@ -151,6 +151,9 @@ void whoBest(vector<account>& users)
 ### Parameters
 - vector\<account\> &users : User 데이터들이 account structure vector 형태로 저장
 
+
+<img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/%EC%88%98%EC%9D%B5%EB%A5%A0%20%EC%9A%B0%EC%88%98%20%EB%AA%A9%EB%A1%9D(E).png" width="600" height="500">
+
 <!-- ---------------------------------------- -->
 
 
