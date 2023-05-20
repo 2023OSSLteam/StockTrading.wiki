@@ -17,6 +17,7 @@ void sell(vector<account> &users, map<string, vector<int>> stockdata)
 ```C++
 void graph(map<string, vector<int>> stockdata)
 ```
+- map<string, vector<int>>& stocks : KOSPI 200 Data로 key값이 종목명 value값이 시계열 데이터
 
 ## O : 우수 고객  
 총 평가 금액이 가장 높은 순의 회원 출력
@@ -32,10 +33,14 @@ void sellALL(vector<account>& users)
 ```C++
 void goNextDay(map<string, vector<int>>& stocks, vector<account>& users)
 ```
+- map<string, vector<int>>& stocks : KOSPI 200 Data로 key값이 종목명 value값이 시계열 데이터
+
 ## I : RSI 보조 지표
 ```C++
 void calculateRSI(map<string, vector<int>>& stocks, string stockName)
 ```
+- map<string, vector<int>>& stocks : KOSPI 200 Data로 key값이 종목명 value값이 시계열 데이터
+
 ## P : 포트폴리오 비중 출력
 ```C++
 void viewPortfolio(account u)
@@ -44,12 +49,19 @@ void viewPortfolio(account u)
 ```C++
 void fallSearch(map<string, vector<int>>& stocks, int fallRate)
 ```
+- map<string, vector<int>>& stocks : KOSPI 200 Data로 key값이 종목명 value값이 시계열 데이터
+
 ## E : User 수익률 순위 기준 출력
 ```C++
 void whoBest(vector<account>& users)
 ```
 
+
 ## V : 현재 주식 시세 출력
 ```C++
 void printNowStock(map<string, vector<int>>& stocks, int rank)
 ```
+
+### Parameters
+- map<string, vector<int>>& stocks : KOSPI 200 Data로 key값이 종목명 value값이 시계열 데이터
+- int rank : 출력할 주식의 수
