@@ -1,5 +1,5 @@
 # Stock Trading System  
-Stock Trading System은 주식 거래를 위한 Cpp 기반 시스템으로, 사용자의 계좌 포트폴리오를 효과적으로 관리하고 주식 시장에 대한 데이터 및 보조 지표를 제공합니다.
+Stock Trading System은 주식 거래를 위한 C++ 기반 시스템으로, 사용자의 계좌 포트폴리오를 효과적으로 관리하고 주식 시장에 대한 데이터 및 보조 지표를 제공합니다.
 
 
 - [CRUD PART](https://github.com/2023OSSLteam/StockTrading/wiki/CRUD)  
