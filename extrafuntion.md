@@ -46,6 +46,7 @@ void ranking(vector<account> users)
 <!-- ---------------------------------------- -->
 
 ## W : 일괄 청산  
+User가 보유한 모든 주식을 매도 후 계좌 정보를 업데이트 합니다.  
 ```C++
 void sellALL(vector<account>& users)
 ```
@@ -55,6 +56,7 @@ void sellALL(vector<account>& users)
 <!-- ---------------------------------------- -->
 
 ## N : 주식 데이터 업데이트
+KOSPI 200의 모든 주식 가격이 -10% ~ 10% 변합니다.  
 ```C++
 void goNextDay(map<string, vector<int>>& stocks, vector<account>& users)
 ```
@@ -65,12 +67,17 @@ void goNextDay(map<string, vector<int>>& stocks, vector<account>& users)
 <!-- ---------------------------------------- -->
 
 ## I : RSI 보조 지표
+검색한 주식의 최근 5일간의 RSI 값을 계산합니다.
+
 ```C++
 void calculateRSI(map<string, vector<int>>& stocks, string stockName)
 ```
 ### Parameters
 - map\<string, vector\<int\>\>& stocks : KOSPI 200 Data로, key값이 종목명 value값이 시계열 데이터
 - string stockName : RSI 산출할 종목 이름
+
+**RSI**는 과매수 / 과매도를 판단할 수 있는 하나의 지표입니다.
+계산 방식은 아래와 같습니다.
 
 $$RSI = 100 - (100 / (1 + RS))$$
 
@@ -88,6 +95,7 @@ RS 계산 방법:
 
 
 ## P : 포트폴리오 비중 출력
+User가 보유 중인 주식들과 현금의 총 비중을 출력합니다.
 ```C++
 void viewPortfolio(account u)
 ```
@@ -97,6 +105,8 @@ void viewPortfolio(account u)
 <!-- ---------------------------------------- -->
 
 ## F : 고점 대비 과대 낙폭 주식 검색
+KOSPI200 내의 N% 이상 하락한 모든 주식을 출력합니다.
+
 ```C++
 void fallSearch(map<string, vector<int>>& stocks, int fallRate)
 ```
@@ -106,6 +116,7 @@ void fallSearch(map<string, vector<int>>& stocks, int fallRate)
 <!-- ---------------------------------------- -->
 
 ## E : User 수익률 순위 기준 출력
+수익률이 높은 순서대로 User의 이름 / 계좌번호 / 수익률을 출력합니다.
 ```C++
 void whoBest(vector<account>& users)
 ```
@@ -116,6 +127,7 @@ void whoBest(vector<account>& users)
 
 
 ## V : 현재 주식 시세 출력
+지정한 개수만큼의 KOSPI200내의 주식의 이름, 현재 가격, 변화율을 출력합니다.
 ```C++
 void printNowStock(map<string, vector<int>>& stocks, int rank)
 ```
