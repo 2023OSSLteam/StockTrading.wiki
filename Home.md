@@ -11,8 +11,8 @@ Stock Trading System은 국내 주식 거래를 위한 C++ 기반 시스템으�
 | Date       | Event                   |
 |------------|-------------------------|
 | Week 10 | **IDEA 구상** 및 **협업 Github repo 생성** |
-| Week 11 | **** **CRUD** |
-| Week 12 | **Extra Function** 구현 및 CRUD Bug Fix |
+| Week 11 | **StockDB, UserDB 구현** 및 **CRUD 구현** |
+| Week 12 | **Extra Function** **구현 및 CRUD Bug Fix** |
 | Week 13 | **최종 점검** 및 **Google Form 제출**|
 
 
