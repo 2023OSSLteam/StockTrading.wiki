@@ -1,4 +1,4 @@
-## **StockStrucuture**  
+## **Stock Strucuture**  
   
    
 | Data         | Variable          | Type   | Description                                    |
@@ -27,3 +27,11 @@
 | 예수금 | cash | int    | 현재 잔여 현금 |
 | 계좌 수익률 | assetReturnRatio | float  | 매입 금액과 평가 금액의 가격 비율 *e.g. 14%*|
 | 계좌 수익 | assetReturnValue | int    | 평가 금액 - 매입 금액 *e.g. 124,000*|
+
+
+
+## **Stock Time Series Data Strucuture**  
+
+| Data       | Variable         | Type   | Description |
+|종목 명|stocks.first|string|KOSPI200 상장된 주식 이름 목록|
+|6개월 종가 데이터|stocks.second|vector<int>|KOSPI200 상장된 주식의 최근 6개월 데이터|
