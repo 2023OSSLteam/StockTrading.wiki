@@ -10,7 +10,7 @@
 | 총 매입금액 | evaluation_amount | double | 해당 주식을 매입한 가격으로 매입가격과 보유 수량의 곱 |
 | 총 평가금액 | holding_amount   | double | 해당 주식의 현재 가치 가격으로 현재가격과 보유 수량의 곱 |
   
-[Stock Strucuture Sample](https://github.com/2023OSSLteam/StockTrading/blob/main/ossproject/data/userdata/1234-5678.txt)
+- [Stock Strucuture Sample](https://github.com/2023OSSLteam/StockTrading/blob/main/ossproject/data/userdata/1234-5678.txt)
 
 ## **Account Strucuture**  
 
@@ -28,7 +28,7 @@
 | 계좌 수익률 | assetReturnRatio | float  | 매입 금액과 평가 금액의 가격 비율 *e.g. 14%*|
 | 계좌 수익 | assetReturnValue | int    | 평가 금액 - 매입 금액 *e.g. 124,000*|
 
-
+- (Account Strucuture Sample)[https://github.com/2023OSSLteam/StockTrading/blob/main/ossproject/data/userdata/user.txt]
 
 ## **Stock Time Series Data Strucuture**  
 
@@ -36,3 +36,5 @@
 |---------------------|-------------------|-----------------|---------------------------------------------------|
 | 종목 명              | stocks.first      | string           | KOSPI200 상장된 주식 이름 목록                      |
 | 6개월 종가 데이터   | stocks.second    | vector\<int>     | KOSPI200 상장된 주식의 최근 6개월 종가 데이터 |
+
+- [Stock Time Series Data Strucuture Sample](https://github.com/2023OSSLteam/StockTrading/blob/main/ossproject/data/stockdata.txt)
