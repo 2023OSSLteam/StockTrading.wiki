@@ -32,6 +32,7 @@
 
 ## **Stock Time Series Data Strucuture**  
 
-| Data       | Variable         | Type   | Description |
-|종목 명|stocks.first|string|KOSPI200 상장된 주식 이름 목록|
-|6개월 종가 데이터|stocks.second|vector<int>|KOSPI200 상장된 주식의 최근 6개월 데이터|
+| Data                | Variable          | Type            | Description                                       |
+|---------------------|-------------------|-----------------|---------------------------------------------------|
+| 종목 명              | stocks.first      | string           | KOSPI200 상장된 주식 이름 목록                      |
+| 6개월 종가 데이터   | stocks.second    | vector\<int>     | KOSPI200 상장된 주식의 최근 6개월 종가 데이터 |
