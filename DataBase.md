@@ -1,11 +1,11 @@
 ## **StockStrucuture**  
-| Data       | Variable         | Type   | Description |
-|종목명|name|string|해당 주식의 이름|
-|매입가격|purchase_price|double|해당 주식 매수 당시의 주식 가격|
-|현재가|current_price|double|현재 해당 주식의 가격|
-|보유 수량|purchase_amount|int|해당 주식 보유량|
-|총 매입금액|evaluation_amount|double|해당 주식을 매입한 가격으로 매입가격과 보유 수량의 곱|
-|총 평가금액|holding_amount|double|해당 주식의 현재 가치 가격으로 현재가격과 보유 수량의 곱|  
+| Data       | Variable         | Type   | Description |  
+|종목명|name|string|해당 주식의 이름|  
+|매입가격|purchase_price|double|해당 주식 매수 당시의 주식 가격|  
+|현재가|current_price|double|현재 해당 주식의 가격|  
+|보유 수량|purchase_amount|int|해당 주식 보유량|  
+|총 매입금액|evaluation_amount|double|해당 주식을 매입한 가격으로 매입가격과 보유 수량의 곱|  
+|총 평가금액|holding_amount|double|해당 주식의 현재 가치 가격으로 현재가격과 보유 수량의 곱|    
 
 
 ## **Account Strucuture**  
