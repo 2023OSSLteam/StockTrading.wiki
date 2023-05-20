@@ -4,7 +4,7 @@
 KOSPI200 데이터 내에 있는 주식이라면,  매수하고자 하는 종목의 입력과 주식 수를 입력 후,
 매수 진행 
 ```C++
-void buy(vector\<account\> &users, map<string, vector\<int\>\> stockdata)
+void buy(vector<account> &users, map<string, vector<int>> stockdata)
 ```
 ### Parameters
 - vector\<account\> &users : User 데이터들이 account structure vector 형태로 저장
@@ -19,7 +19,7 @@ void sell(vector<account> &users, map<string, vector<int>> stockdata)
 ```
 
 ### Parameters
-- vector<account> &users : User 데이터들이 account structure vector 형태로 저장
+- vector\<account\> &users : User 데이터들이 account structure vector 형태로 저장
 
 <!-- ---------------------------------------- -->
 
@@ -29,7 +29,7 @@ void sell(vector<account> &users, map<string, vector<int>> stockdata)
 void graph(map<string, vector<int>> stockdata)
 ```
 ### Parameters
-- map<string, vector<int>>& stocks : KOSPI 200 Data로, key값이 종목명 value값인 시계열 데이터
+- map\<string, vector<int\>\>& stocks : KOSPI 200 Data로, key값이 종목명 value값인 시계열 데이터
 
 <!-- ---------------------------------------- -->
 
@@ -39,7 +39,7 @@ void graph(map<string, vector<int>> stockdata)
 void ranking(vector<account> users)
 ```
 ### Parameters
-- vector<account> users : User 데이터들이 account structure vector 형태로 저장
+- vector\<account\> users : User 데이터들이 account structure vector 형태로 저장
 
 <!-- ---------------------------------------- -->
 
@@ -48,7 +48,7 @@ void ranking(vector<account> users)
 void sellALL(vector<account>& users)
 ```
 ### Parameters
-- vector<account> &users : User 데이터들이 account structure vector 형태로 저장
+- vector\<account\> &users : User 데이터들이 account structure vector 형태로 저장
 
 <!-- ---------------------------------------- -->
 
@@ -57,7 +57,7 @@ void sellALL(vector<account>& users)
 void goNextDay(map<string, vector<int>>& stocks, vector<account>& users)
 ```
 ### Parameters
-- map<string, vector<int>>& stocks : KOSPI 200 Data로, key값이 종목명 value값인 시계열 데이터
+- map\<string, vector\<int\>\>& stocks : KOSPI 200 Data로, key값이 종목명 value값인 시계열 데이터
 
 
 <!-- ---------------------------------------- -->
@@ -67,7 +67,7 @@ void goNextDay(map<string, vector<int>>& stocks, vector<account>& users)
 void calculateRSI(map<string, vector<int>>& stocks, string stockName)
 ```
 ### Parameters
-- map<string, vector<int>>& stocks : KOSPI 200 Data로, key값이 종목명 value값인 시계열 데이터
+- map\<string, vector\<int\>\>& stocks : KOSPI 200 Data로, key값이 종목명 value값인 시계열 데이터
 
 <!-- ---------------------------------------- -->
 
@@ -86,7 +86,7 @@ void viewPortfolio(account u)
 void fallSearch(map<string, vector<int>>& stocks, int fallRate)
 ```
 ### Parameters
-- map<string, vector<int>>& stocks : KOSPI 200 Data로, key값이 종목명 value값인 시계열 데이터
+- map\<string, vector\<int\>\>& stocks : KOSPI 200 Data로, key값이 종목명 value값인 시계열 데이터
 - int fallRate : 고점 대비 하락한 비율 값
 <!-- ---------------------------------------- -->
 
@@ -95,7 +95,7 @@ void fallSearch(map<string, vector<int>>& stocks, int fallRate)
 void whoBest(vector<account>& users)
 ```
 ### Parameters
-- vector<account> &users : User 데이터들이 account structure vector 형태로 저장
+- vector\<account\> &users : User 데이터들이 account structure vector 형태로 저장
 
 <!-- ---------------------------------------- -->
 
@@ -106,5 +106,5 @@ void printNowStock(map<string, vector<int>>& stocks, int rank)
 ```
 
 ### Parameters
-- map<string, vector<int>>& stocks : KOSPI 200 Data로, key값이 종목명 value값인 시계열 데이터
+- map\<string, vector\<int\>\>& stocks : KOSPI 200 Data로, key값이 종목명 value값인 시계열 데이터
 - int rank : 출력할 주식의 수
