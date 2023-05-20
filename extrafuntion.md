@@ -47,3 +47,8 @@ void fallSearch(map<string, vector<int>>& stocks, int fallRate)
 ```C++
 void whoBest(vector<account>& users)
 ```
+
+## V : 현재 주식 시세를 출력
+```C++
+void printNowStock(map<string, vector<int>>& stocks, int rank)
+```
