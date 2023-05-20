@@ -10,7 +10,7 @@
 | 총 매입금액 | evaluation_amount | double | 해당 주식을 매입한 가격으로 매입가격과 보유 수량의 곱 |
 | 총 평가금액 | holding_amount   | double | 해당 주식의 현재 가치 가격으로 현재가격과 보유 수량의 곱 |
   
-
+[Stock Strucuture Sample](https://github.com/2023OSSLteam/StockTrading/blob/main/ossproject/data/userdata/1234-5678.txt)
 
 ## **Account Strucuture**  
 
