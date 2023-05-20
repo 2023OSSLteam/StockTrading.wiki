@@ -1,7 +1,7 @@
 ## B : 주식 매수
 주식 구매 기능
 이름, 계좌번호, 비밀번호로 User 계좌로 접근 후,
-KOSPI200 데이터 내에 있는 주식이라면, 매수하고자 하는 종목의 입력과 주식 수를 입력 후,
+KOSPI200 데이터 내에 있는 주식이라면,  매수하고자 하는 종목의 입력과 주식 수를 입력 후,
 매수 진행 
 ```C++
 void buy(vector<account> &users, map<string, vector<int>> stockdata)
