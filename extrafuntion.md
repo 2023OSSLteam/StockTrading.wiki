@@ -29,7 +29,7 @@ void sell(vector<account> &users, map<string, vector<int>> stockdata)
 void graph(map<string, vector<int>> stockdata)
 ```
 ### Parameters
-- map<string, vector<int>>& stocks : KOSPI 200 Data로 key값이 종목명 value값이 시계열 데이터
+- map<string, vector<int>>& stocks : KOSPI 200 Data로, key값이 종목명 value값인 시계열 데이터
 
 <!-- ---------------------------------------- -->
 
@@ -57,7 +57,7 @@ void sellALL(vector<account>& users)
 void goNextDay(map<string, vector<int>>& stocks, vector<account>& users)
 ```
 ### Parameters
-- map<string, vector<int>>& stocks : KOSPI 200 Data로 key값이 종목명 value값이 시계열 데이터
+- map<string, vector<int>>& stocks : KOSPI 200 Data로, key값이 종목명 value값인 시계열 데이터
 
 
 <!-- ---------------------------------------- -->
@@ -67,7 +67,7 @@ void goNextDay(map<string, vector<int>>& stocks, vector<account>& users)
 void calculateRSI(map<string, vector<int>>& stocks, string stockName)
 ```
 ### Parameters
-- map<string, vector<int>>& stocks : KOSPI 200 Data로 key값이 종목명 value값이 시계열 데이터
+- map<string, vector<int>>& stocks : KOSPI 200 Data로, key값이 종목명 value값인 시계열 데이터
 
 <!-- ---------------------------------------- -->
 
@@ -86,7 +86,7 @@ void viewPortfolio(account u)
 void fallSearch(map<string, vector<int>>& stocks, int fallRate)
 ```
 ### Parameters
-- map<string, vector<int>>& stocks : KOSPI 200 Data로 key값이 종목명 value값이 시계열 데이터
+- map<string, vector<int>>& stocks : KOSPI 200 Data로, key값이 종목명 value값인 시계열 데이터
 - int fallRate : 고점 대비 하락한 비율 값
 <!-- ---------------------------------------- -->
 
@@ -106,5 +106,5 @@ void printNowStock(map<string, vector<int>>& stocks, int rank)
 ```
 
 ### Parameters
-- map<string, vector<int>>& stocks : KOSPI 200 Data로 key값이 종목명 value값이 시계열 데이터
+- map<string, vector<int>>& stocks : KOSPI 200 Data로, key값이 종목명 value값인 시계열 데이터
 - int rank : 출력할 주식의 수
