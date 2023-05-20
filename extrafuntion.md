@@ -7,6 +7,7 @@ KOSPI200 데이터 내에 있는 주식이라면, 매수하고자 하는 종목�
 void buy(vector<account> &users, map<string, vector<int>> stockdata)
 ```
 ### Parameters
+- vector<account> &users : User 데이터들이 account structure vector 형태로 저장
 
 <!-- ---------------------------------------- -->
 
@@ -18,6 +19,7 @@ void sell(vector<account> &users, map<string, vector<int>> stockdata)
 ```
 
 ### Parameters
+- vector<account> &users : User 데이터들이 account structure vector 형태로 저장
 
 <!-- ---------------------------------------- -->
 
@@ -37,6 +39,7 @@ void graph(map<string, vector<int>> stockdata)
 void ranking(vector<account> users)
 ```
 ### Parameters
+- vector<account> users : User 데이터들이 account structure vector 형태로 저장
 
 <!-- ---------------------------------------- -->
 
@@ -45,6 +48,7 @@ void ranking(vector<account> users)
 void sellALL(vector<account>& users)
 ```
 ### Parameters
+- vector<account> &users : User 데이터들이 account structure vector 형태로 저장
 
 <!-- ---------------------------------------- -->
 
@@ -52,8 +56,9 @@ void sellALL(vector<account>& users)
 ```C++
 void goNextDay(map<string, vector<int>>& stocks, vector<account>& users)
 ```
-- map<string, vector<int>>& stocks : KOSPI 200 Data로 key값이 종목명 value값이 시계열 데이터
 ### Parameters
+- map<string, vector<int>>& stocks : KOSPI 200 Data로 key값이 종목명 value값이 시계열 데이터
+
 
 <!-- ---------------------------------------- -->
 
@@ -72,6 +77,7 @@ void calculateRSI(map<string, vector<int>>& stocks, string stockName)
 void viewPortfolio(account u)
 ```
 ### Parameters
+- account u : User의 계좌 정보
 
 <!-- ---------------------------------------- -->
 
@@ -81,7 +87,7 @@ void fallSearch(map<string, vector<int>>& stocks, int fallRate)
 ```
 ### Parameters
 - map<string, vector<int>>& stocks : KOSPI 200 Data로 key값이 종목명 value값이 시계열 데이터
-
+- int fallRate : 고점 대비 하락한 비율 값
 <!-- ---------------------------------------- -->
 
 ## E : User 수익률 순위 기준 출력
@@ -89,6 +95,10 @@ void fallSearch(map<string, vector<int>>& stocks, int fallRate)
 void whoBest(vector<account>& users)
 ```
 ### Parameters
+- vector<account> &users : User 데이터들이 account structure vector 형태로 저장
+
+<!-- ---------------------------------------- -->
+
 
 ## V : 현재 주식 시세 출력
 ```C++
