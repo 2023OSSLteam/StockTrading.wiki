@@ -23,5 +23,10 @@ Stock Trading System은 국내 주식 거래를 위한 C++ 기반 시스템으�
 - KOSPI200 Data Scraping <br> 
 - DataBase 구축  <br> 
 - LoadData 구현 <br> 
-- 구현 <br> 
-- 구현  <br> - sellALL구현  <br> - goNextDay구현  <br> - fallSearch구현  <br> - viewPortfolio구현  <br> - calculateRSI구현  <br> - printNowStock구현 <br> - whoBest구현 | "" |
+- sellALL구현  <br> 
+- goNextDay구현  <br> 
+- fallSearch구현  <br> 
+- viewPortfolio구현  <br> 
+- calculateRSI구현  <br> 
+- printNowStock구현 <br> 
+- whoBest구현 <br>  
