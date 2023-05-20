@@ -17,4 +17,4 @@ Stock Trading System은 국내 주식 거래를 위한 C++ 기반 시스템으�
 |---------|------------|
 | ![User 2](https://avatars.githubusercontent.com/u/98140860?v=4)       | ![User 1](https://avatars.githubusercontent.com/u/130415523?v=4) |
 | 포항에서 **AI Quant Developer**를 꿈꾸다..!! | "" |
-| - KOSPI200 Data Scraping - DataBase 구축   | "" |
+| - KOSPI200 Data Scraping  - DataBase 구축   | "" |
