@@ -13,7 +13,7 @@ Pandas로 재구성하였습니다.
 
 - [한국거래소 KRX](http://www.krx.co.kr/main/main.jsp)  
 - [Pykrx](https://github.com/sharebook-kr/pykrx)  
-- [Data Scrapping Code] (https://github.com/2023OSSLteam/StockTrading/blob/main/ossproject/data/stock.py)  
+- [Data Scrapping Code(https://github.com/2023OSSLteam/StockTrading/blob/main/ossproject/data/stock.py)  
 
 ## Schedule
 | Date       | Event                   |
