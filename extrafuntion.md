@@ -113,7 +113,7 @@ RS 계산 방법:
 5. RS를 AG를 AL로 나누어 계산합니다.
 
 
-<img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/%EC%A3%BC%EC%8B%9D%20RSI%20%EA%B3%84%EC%82%B0(I).png" width="400" height="300">
+<img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/%EC%A3%BC%EC%8B%9D%20RSI%20%EA%B3%84%EC%82%B0(I).png" width="400" height="200">
 
 <!-- ---------------------------------------- -->
 
