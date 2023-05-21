@@ -127,7 +127,7 @@ void viewPortfolio(account u)
 - account u : User의 계좌 정보
 
 
-<img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%ED%99%95%EC%9D%B8(P).png" width="500" height="400">
+<img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%ED%99%95%EC%9D%B8(P).png" width="400" height="350">
 
 <!-- ---------------------------------------- -->
 
