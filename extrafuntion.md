@@ -169,3 +169,5 @@ void printNowStock(map<string, vector<int>>& stocks, int rank)
 ### Parameters
 - map\<string, vector\<int\>\>& stocks : KOSPI 200 Data로, key값이 종목명 value값이 시계열 데이터
 - int rank : 출력할 주식의 수
+
+<img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/goNextDay_1.png?raw=true" width="500" height="350">
