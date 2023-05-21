@@ -11,9 +11,9 @@ Stock Trading System은 국내 주식 거래를 위한 C++ 기반 시스템으�
 한국거래소 KRX에서 제공하는 데이터를 Python Pykrx API를 사용하여 수집한 후  
 Pandas로 재구성하였습니다.  
 
-[한국거래소 KRX](http://www.krx.co.kr/main/main.jsp)
-[Pykrx](https://github.com/sharebook-kr/pykrx)
-[Data Scrapping Code](https://github.com/2023OSSLteam/StockTrading/blob/main/ossproject/data/stock.py)
+- [한국거래소 KRX](http://www.krx.co.kr/main/main.jsp)  
+- [Pykrx](https://github.com/sharebook-kr/pykrx)  
+- [Data Scrapping Code] (https://github.com/2023OSSLteam/StockTrading/blob/main/ossproject/data/stock.py)  
 
 ## Schedule
 | Date       | Event                   |
