@@ -4,6 +4,9 @@
 ```C++
 void create (vector<account> &users,map<string, vector<int>> stockdata)
 ```
+### Parameters
+- vector\<account\> &users : User 데이터들이 account structure vector 형태로 저장
+- map\<string, vector\<int\>\>& stocks : KOSPI 200 Data로, key값이 종목명 value값이 시계열 데이터
 
 <img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85(C).png" width="500" height="300"/>
 
@@ -14,7 +17,8 @@ User의 이름, 계좌번호, 비밀번호 입력 시
 ```C++
 int readall(vector<account> users)
 ```
-
+### Parameters
+- vector\<account\> &users : User 데이터들이 account structure vector 형태로 저장
 
 <img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/read(R).png" width="500" height="300">  
 
@@ -24,6 +28,8 @@ int readall(vector<account> users)
 ```C++
 int readall(vector<account> users)
 ```
+### Parameters
+- vector\<account\> users : User 데이터들이 account structure vector 형태로 저장  
 
 <img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/readALL.png" width="500" height="700">
 
@@ -32,7 +38,8 @@ int readall(vector<account> users)
 ```C++
 void update(vector<account> users);
 ```
-
+### Parameters
+- vector\<account\> users : User 데이터들이 account structure vector 형태로 저장  
 <img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/update(U)-%EC%98%88%EC%88%98%EA%B8%88%20%EC%B6%A9%EC%A0%84.png" width="500" height="700">
 
 <img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/update(U)-%EA%B3%84%EC%A2%8C%EB%B3%80%EA%B2%BD.png" width="500" height="700">
@@ -43,5 +50,6 @@ void update(vector<account> users);
 ```C++
 void del(vector<account> &users);
 ```
-
+### Parameters
+- vector\<account\> &users : User 데이터들이 account structure vector 형태로 저장  
 <img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/%ED%83%88%ED%87%B4(D).png" width="500" height="400">
