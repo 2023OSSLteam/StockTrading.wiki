@@ -82,6 +82,9 @@ void goNextDay(map<string, vector<int>>& stocks, vector<account>& users)
 ### Parameters
 - map\<string, vector\<int\>\>& stocks : KOSPI 200 Data로, key값이 종목명 value값인 시계열 데이터
 
+<img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/goNextDay_1.png?raw=true" width="600" height="500">  
+<img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/goNextDay_2.png?raw=true" width="600" height="500">  
+<img src="https://github.com/2023OSSLteam/StockTrading/blob/main/screenshots/goNextDay_3.png?raw=true" width="600" height="500">  
 
 <!-- ---------------------------------------- -->
 
