@@ -18,10 +18,10 @@ Pandas로 재구성하였습니다.
 ## Schedule
 | Date       | Event                   |
 |------------|-------------------------|
-| Week 10 | **IDEA 구상** 및 **협업 Github repo 생성** |
-| Week 11 | **StockDB, UserDB 구현** 및 **CRUD 구현** |
-| Week 12 | **Extra Function** **구현 및 CRUD Bug Fix** |
-| Week 13 | **최종 점검** 및 **Google Form 제출**|
+| **Week 10** | **IDEA 구상** 및 **협업 Github repo 생성** |
+| **Week 11** | **StockDB, UserDB 구현** 및 **CRUD 구현** |
+| **Week 12** | **Extra Function** **구현 및 CRUD Bug Fix** |
+| **Week 13** | **최종 점검** 및 **Google Form 제출**|
 
 
 ## Co-Developer
