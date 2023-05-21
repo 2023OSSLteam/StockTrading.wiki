@@ -33,11 +33,12 @@ Stock Trading System은 국내 주식 거래를 위한 C++ 기반 시스템으�
 - fallSearch 기능 구현  <br> 
 - viewPortfolio 기능 구현  <br> 
 - calculateRSI 기능 구현  <br> 
+- 수익률 순위 출력 기능 구현 <br> 
 
 ### Position of 김성지
 - CRUD 구축  <br>
 - 구매 및 판매 기능 구축<br>
 - 차트 기능 구축<br>
 - 우선 순위 기능 구축<br>
-- 수익률 순위 출력
+
 - 현재 주식 시세 출력
